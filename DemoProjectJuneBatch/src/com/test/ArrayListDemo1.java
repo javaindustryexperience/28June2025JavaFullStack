@@ -11,6 +11,6 @@ public class ArrayListDemo1 {
 		al.add("mumbai");
 		al.add("bangalore");
 		al.add("delhi");
-		System.out.println(al);
+		System.out.println("Cities are >>>>>"+al);
 	}
 }
