@@ -11,6 +11,9 @@ public class HashSetDemo1 {
 		hs.add(20);
 		hs.add(30);
 		hs.add(40);
-		System.out.println(hs);
+		for(Integer i: hs) {
+			System.out.println(i);
+		}
+		//System.out.println(hs);
 	}
 }
